@@ -1,6 +1,6 @@
 cask "findlatch" do
-  version "0.10.0"
-  sha256 "f6baecf78d5492d0f1fe7ef741276af153bd8cae5acee07d67614b7e3a3bf720"
+  version "0.11.0"
+  sha256 "0a7716902f98b380b8d248984b42fcff320c409957422bfa8f34b2bc51679abb"
 
   url "https://github.com/jackie30O7/Findlatch/releases/download/v#{version}/Findlatch.dmg"
   name "Findlatch"
