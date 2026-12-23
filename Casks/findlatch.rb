@@ -1,6 +1,6 @@
 cask "findlatch" do
-  version "0.5.0"
-  sha256 "6ad4d58a37612402281b278939bd588b7cd6a28a3bcc7b9f69c686d068477e25"
+  version "0.10.0"
+  sha256 "f6baecf78d5492d0f1fe7ef741276af153bd8cae5acee07d67614b7e3a3bf720"
 
   url "https://github.com/jackie30O7/Findlatch/releases/download/v#{version}/Findlatch.dmg"
   name "Findlatch"
@@ -12,6 +12,7 @@ cask "findlatch" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Findlatch.app"
