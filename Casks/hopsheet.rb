@@ -1,6 +1,6 @@
 cask "hopsheet" do
-  version "4.23.1"
-  sha256 "d7623aad37b48d82a696332860540cd20340a129f974b0524a2753101952e996"
+  version "4.23.5"
+  sha256 "d8906aa5c71372953ed3d909bed0ca7262737f2920a6d79f284fabdbfdca3718"
 
   url "https://github.com/jackie30O7/Hopsheet/releases/download/v#{version}/Hopsheet.dmg"
   name "Hopsheet"
