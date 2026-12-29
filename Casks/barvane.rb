@@ -1,6 +1,6 @@
 cask "barvane" do
-  version "1.4.0"
-  sha256 "3a70c63c979bed7fc482d615b996d6c142034bc5b47032721a5f4cb20f6905b2"
+  version "1.5.0"
+  sha256 "c459b486e1ab47d5685be99978e4a3c9753c48463002a55231f36a1b4444a535"
 
   url "https://github.com/jackie30O7/Barvane/releases/download/v#{version}/Barvane.dmg"
   name "Barvane"
