@@ -1,6 +1,6 @@
 cask "stackvane" do
-  version "2.38.0"
-  sha256 "9ffe8cc49975ae2775a6936610bde5438459cdd2150c8702c5bab66df25fc1a6"
+  version "2.39.0"
+  sha256 "ff040e1336c62cfedfa47f251157d0aa45aad2086775dcf6eda823eaa0fa4bb3"
 
   url "https://github.com/jackie30O7/Stackvane/releases/download/v#{version}/Stackvane.dmg"
   name "Stackvane"
